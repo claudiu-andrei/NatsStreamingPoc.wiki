@@ -4,13 +4,12 @@ Welcome to the NatsStreamingPoc wiki!
 
 >
 > public void ConfigureServices(IServiceCollection services) 
-
+>
 > {
-
+>
 >     services.AddStreamingService("nats://localhost:4222"); 
-
+>
 > }
-
 >
 
 #Publish example:
