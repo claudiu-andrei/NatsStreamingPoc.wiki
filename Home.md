@@ -3,6 +3,7 @@ Welcome to the NatsStreamingPoc wiki!
 #Setup - add and configure streaming service
 
 >
+>
 > public void ConfigureServices(IServiceCollection services) 
 >
 > {
@@ -10,6 +11,7 @@ Welcome to the NatsStreamingPoc wiki!
 >     services.AddStreamingService("nats://localhost:4222"); 
 >
 > }
+>
 >
 
 #Publish example:
