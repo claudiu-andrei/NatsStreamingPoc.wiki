@@ -2,13 +2,13 @@ Welcome to the NatsStreamingPoc wiki!
 
 #Setup - add and configure streaming service
 
-`public void ConfigureServices(IServiceCollection services) `
+`public void ConfigureServices(IServiceCollection services) 
 
-`{`
+{
 
-    `services.AddStreamingService("nats://localhost:4222"); `
+    services.AddStreamingService("nats://localhost:4222"); 
 
-`}`
+}`
 
 
 #Publish example:
