@@ -54,10 +54,8 @@ subscribeOptions,
 "someSubject", 
 "someGroup", 
 async model => { 
-
-#dummmy action to be done with the received event content 
-
-Console.WriteLine($"Received Message: {model.Content}"); 
-await Task.Delay(2000); 
+    #dummmy action to be done with the received event content 
+    Console.WriteLine($"Received Message: {model.Content}"); 
+    await Task.Delay(2000); 
 });
 ```
